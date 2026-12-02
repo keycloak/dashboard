@@ -1,0 +1,405 @@
+AzureDB IT	Login to Azure	﻿2026-12-02T04:07:39.3976321Z ##[group]Run azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3976616Z with:
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3977934Z   creds: ***
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3978110Z   enable-AzPSSession: false
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3978315Z   environment: azurecloud
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3978515Z   allow-no-subscriptions: false
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3978727Z   audience: api://AzureADTokenExchange
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3978951Z   auth-type: SERVICE_PRINCIPAL
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3979150Z   mask-client-id: true
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3979329Z env:
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3979500Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3979735Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3979985Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3980184Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.3980376Z ##[endgroup]
+AzureDB IT	Login to Azure	2026-12-02T04:07:39.4314073Z Running Azure CLI Login.
+AzureDB IT	Login to Azure	2026-12-02T04:07:41.5892605Z [command]/usr/bin/az cloud set -n azurecloud
+AzureDB IT	Login to Azure	2026-12-02T04:07:42.0400937Z Done setting cloud: "azurecloud"
+AzureDB IT	Login to Azure	2026-12-02T04:07:42.0404566Z Note: Azure/login action also supports OIDC login mechanism. Refer https://github.com/azure/login#configure-a-service-principal-with-a-federated-credential-to-use-oidc-based-authentication for more details.
+AzureDB IT	Login to Azure	2026-12-02T04:07:42.0405628Z Attempting Azure CLI login by using service principal with secret...
+AzureDB IT	Login to Azure	2026-12-02T04:07:43.1738109Z ##[error]AADSTS7000215: Invalid client secret provided. Ensure the secret being sent in the request is the client secret value, not the client secret ID, for a secret added to app '***'. Trace ID: 4fef6a5e-e5ba-430a-9fa9-d8158d06e900 Correlation ID: 14da2597-12cd-4fd3-8c7c-a68083d828d7 Timestamp: 2026-12-02 04:07:42Z
+AzureDB IT	Login to Azure	
+AzureDB IT	Login to Azure	2026-12-02T04:07:43.1745250Z ##[error]The error may be caused by passing a service principal certificate with --password. Please note that --password no longer accepts a service principal certificate. To pass a service principal certificate, use --certificate instead.
+AzureDB IT	Login to Azure	
+AzureDB IT	Login to Azure	2026-12-02T04:07:43.2568077Z ##[error]Login failed with Error: The process '/usr/bin/az' failed with exit code 1. Double check if the 'auth-type' is correct. Refer to https://github.com/Azure/login#readme for more information.
+Store IT (additional) (edb)	Login to Quay.io	﻿2026-12-02T04:12:20.6631127Z ##[group]Run docker/login-action@dbcb813823bdd20940b903addbd779551569679f
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:20.6631620Z with:
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:20.6632168Z   username: ***
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:20.6632652Z   password: ***
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:20.6632959Z   registry: quay.io
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:20.6633267Z   logout: true
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:20.6633546Z env:
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:20.6633839Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:20.6634284Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:20.6634684Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:20.6635043Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:20.6635375Z ##[endgroup]
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:20.8300389Z Logging into quay.io...
+Store IT (additional) (edb)	Login to Quay.io	2026-12-02T04:12:21.2252325Z ##[error]Error response from daemon: Get "https://quay.io/v2/": unauthorized: Could not find robot with username: *** and supplied password.
+Status Check - Keycloak CI	Run ./.github/actions/status-check	﻿2026-12-02T04:56:19.1340282Z Prepare all required actions
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1415726Z ##[group]Run ./.github/actions/status-check
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1416103Z with:
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1424132Z   jobs: {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "conditional": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	      "ci-sssd": "true",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	      "ci-webauthn": "true",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	      "ci-aurora": "false",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	      "ci-additional-dbs": "true",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	      "ci-admin-v2": "true",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	      "ci-store": "true",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	      "ci-azure": "true",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	      "ci-jackson3": "true",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	      "ci": "true",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	      "ci-quarkus": "true"
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    }
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "build": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "unit-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "sast-check": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "base-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "adapter-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "quarkus-unit-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "quarkus-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "jdk-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "store-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "store-integration-tests-additional": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "failure",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "volatile-sessions-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "http-client-v2-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "store-model-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "clustering-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "fips-unit-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "fips-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "forms-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "webauthn-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "sssd-unit-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "migration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "migration-tests-cs": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "external-infinispan-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "test-framework": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "base-new-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "mixed-cluster-compatibility-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "skipped",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "scim-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "ssf-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "authzen-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "admin-v2-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "jackson3-admin-client-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "testsuite-deprecation-check": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "stateless-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  },
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  "stateless-cluster-integration-tests": {
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "result": "success",
+Status Check - Keycloak CI	Run ./.github/actions/status-check	    "outputs": {}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	  }
+Status Check - Keycloak CI	Run ./.github/actions/status-check	}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1432924Z env:
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1433178Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1433544Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1433922Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1434228Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1434509Z ##[endgroup]
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1489997Z ##[start-action display=Check jobs;id=__self.check-jobs]
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1549541Z ##[group]Run JOBS='{
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1550256Z ^[[36;1mJOBS='{^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1550541Z ^[[36;1m  "conditional": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1550891Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1551203Z ^[[36;1m    "outputs": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1551479Z ^[[36;1m      "ci-sssd": "true",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1552008Z ^[[36;1m      "ci-webauthn": "true",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1552326Z ^[[36;1m      "ci-aurora": "false",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1552653Z ^[[36;1m      "ci-additional-dbs": "true",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1552994Z ^[[36;1m      "ci-admin-v2": "true",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1553593Z ^[[36;1m      "ci-store": "true",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1553889Z ^[[36;1m      "ci-azure": "true",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1554192Z ^[[36;1m      "ci-jackson3": "true",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1554509Z ^[[36;1m      "ci": "true",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1554825Z ^[[36;1m      "ci-quarkus": "true"^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1555111Z ^[[36;1m    }^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1555342Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1555615Z ^[[36;1m  "build": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1555880Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1556184Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1556465Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1556722Z ^[[36;1m  "unit-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1557014Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1557312Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1557575Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1557815Z ^[[36;1m  "sast-check": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1558090Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1558382Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1558643Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1558900Z ^[[36;1m  "base-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1559219Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1559514Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1559777Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1560042Z ^[[36;1m  "adapter-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1560368Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1560652Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1560907Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1561162Z ^[[36;1m  "quarkus-unit-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1561465Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1562031Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1562507Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1562949Z ^[[36;1m  "quarkus-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1563512Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1563851Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1564129Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1564373Z ^[[36;1m  "jdk-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1564682Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1564965Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1565222Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1565475Z ^[[36;1m  "store-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1565786Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1566131Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1566474Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1566765Z ^[[36;1m  "store-integration-tests-additional": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1567480Z ^[[36;1m    "result": "failure",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1567798Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1568098Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1568355Z ^[[36;1m  "volatile-sessions-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1568676Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1568971Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1569229Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1569484Z ^[[36;1m  "http-client-v2-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1569803Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1570091Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1570350Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1570594Z ^[[36;1m  "store-model-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1570883Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1571172Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1571439Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1571902Z ^[[36;1m  "clustering-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1572309Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1572612Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1572877Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1573121Z ^[[36;1m  "fips-unit-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1573410Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1573698Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1573962Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1574214Z ^[[36;1m  "fips-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1574534Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1574997Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1575257Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1575512Z ^[[36;1m  "forms-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1575827Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1576108Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1576367Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1576627Z ^[[36;1m  "webauthn-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1576951Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1577241Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1577501Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1577758Z ^[[36;1m  "sssd-unit-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1578047Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1578330Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1578584Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1578820Z ^[[36;1m  "migration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1579104Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1579381Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1579651Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1579897Z ^[[36;1m  "migration-tests-cs": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1580193Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1580475Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1580738Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1580993Z ^[[36;1m  "external-infinispan-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1661184Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1662245Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1662852Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1663328Z ^[[36;1m  "test-framework": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1663875Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1664443Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1664904Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1665387Z ^[[36;1m  "base-new-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1666001Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1666588Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1667074Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1667614Z ^[[36;1m  "mixed-cluster-compatibility-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1668312Z ^[[36;1m    "result": "skipped",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1668851Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1669328Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1669789Z ^[[36;1m  "scim-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1670347Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1670867Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1671335Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1672055Z ^[[36;1m  "ssf-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1672625Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1673429Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1673894Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1674365Z ^[[36;1m  "authzen-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1674950Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1675470Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1675936Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1676368Z ^[[36;1m  "admin-v2-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1676988Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1677538Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1677999Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1678466Z ^[[36;1m  "jackson3-admin-client-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1678859Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1679177Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1679454Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1679740Z ^[[36;1m  "testsuite-deprecation-check": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1680094Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1680392Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1680677Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1680930Z ^[[36;1m  "stateless-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1681229Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1681523Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1682043Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1682344Z ^[[36;1m  "stateless-cluster-integration-tests": {^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1682709Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1683227Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1683498Z ^[[36;1m  }^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1683730Z ^[[36;1m}'^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1683977Z ^[[36;1m^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1684216Z ^[[36;1mecho "Job status:"^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1684608Z ^[[36;1mecho $JOBS | jq -r 'to_entries[] | " - \(.key): \(.value.result)"'^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1685012Z ^[[36;1m^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1685345Z ^[[36;1mfor i in $(echo $JOBS | jq -r 'to_entries[] | .value.result'); do^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1685810Z ^[[36;1m  if [ "$i" != "success" ] && [ "$i" != "skipped" ]; then^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1686179Z ^[[36;1m    echo ""^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1686461Z ^[[36;1m    echo "Status check not okay!"^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1686774Z ^[[36;1m    exit 1^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1687020Z ^[[36;1m  fi^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1687251Z ^[[36;1mdone^[[0m
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1727020Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1727462Z env:
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1727710Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1728094Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1728472Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1728762Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1729037Z ##[endgroup]
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1888976Z Job status:
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1917880Z  - conditional: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1918280Z  - build: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1918578Z  - unit-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1918877Z  - sast-check: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1919193Z  - base-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1919557Z  - adapter-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1919958Z  - quarkus-unit-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1920305Z  - quarkus-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1920659Z  - jdk-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1921015Z  - store-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1921401Z  - store-integration-tests-additional: failure
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1922010Z  - volatile-sessions-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1922386Z  - http-client-v2-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1922720Z  - store-model-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1923127Z  - clustering-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1923497Z  - fips-unit-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1923834Z  - fips-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1924185Z  - forms-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1924548Z  - webauthn-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1924903Z  - sssd-unit-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1925309Z  - migration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1925843Z  - migration-tests-cs: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1926682Z  - external-infinispan-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1927270Z  - test-framework: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1927771Z  - base-new-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1928283Z  - mixed-cluster-compatibility-tests: skipped
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1928798Z  - scim-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1929400Z  - ssf-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1930014Z  - authzen-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1930590Z  - admin-v2-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1931117Z  - jackson3-admin-client-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1932095Z  - testsuite-deprecation-check: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1932706Z  - stateless-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1933313Z  - stateless-cluster-integration-tests: success
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1957425Z 
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1957627Z Status check not okay!
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1971580Z ##[error]Process completed with exit code 1.
+Status Check - Keycloak CI	Run ./.github/actions/status-check	2026-12-02T04:56:19.1989188Z ##[end-action id=__self.check-jobs;outcome=failure;conclusion=failure;duration_ms=49]

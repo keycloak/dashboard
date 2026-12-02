@@ -1,0 +1,1354 @@
+Adapter IT	UNKNOWN STEP	﻿2026-11-25T11:01:17.6475684Z Current runner version: '2.338.2'
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6501443Z ##[group]Runner Image Provisioner
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6502392Z Hosted Compute Agent
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6503029Z Version: 20261111.635
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6503684Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6504533Z Build Date: 2026-11-11T01:49:01Z
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6505275Z Worker ID: {65898479-add2-4c9a-b0c5-6c0b172d1de0}
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6506010Z Region: westus
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6506699Z Cloud: Azure
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6507280Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6509355Z ##[group]Operating System
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6510557Z Ubuntu
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6511432Z 26.04.1
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6512459Z LTS
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6513298Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6514284Z ##[group]Runner Image
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6515406Z Image: ubuntu-26.04
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6516341Z Version: 20261116.202.1
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6518700Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261116.202/images/ubuntu/Ubuntu2604-Readme.md
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6521640Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261116.202
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6523313Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6525210Z ##[group]GITHUB_TOKEN Permissions
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6527406Z Contents: read
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6528638Z Metadata: read
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6529703Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6532679Z Secret source: None
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6534410Z Cache mode: write
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.6535562Z Prepare workflow directory
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.7084256Z Prepare all required actions
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:17.7148176Z Getting action download info
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.0519330Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.2690135Z Complete job name: Adapter IT
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3589609Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3590808Z with:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3591294Z   repository: keycloak/keycloak
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3595215Z   token: ***
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3595665Z   ssh-strict: true
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3596127Z   ssh-user: git
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3596578Z   persist-credentials: true
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3597074Z   clean: true
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3597525Z   sparse-checkout-cone-mode: true
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3598051Z   fetch-depth: 1
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3598648Z   fetch-tags: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3599101Z   show-progress: true
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3599545Z   lfs: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3599958Z   submodules: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3600412Z   set-safe-directory: true
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3600931Z   allow-unsafe-pr-checkout: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3601710Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3602145Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3602819Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3603480Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3604004Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.3604505Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6805828Z Syncing repository: keycloak/keycloak
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6807618Z ##[group]Getting Git version info
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6808657Z Working directory is '/home/runner/work/keycloak/keycloak'
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6809772Z [command]/usr/bin/git version
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6819341Z git version 2.56.1
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6841212Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6851986Z Temporarily overriding HOME='/home/runner/work/_temp/b3e6879b-63c6-4dc1-b071-5944553a0109' before making global git config changes
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6854073Z Adding repository directory to the temporary git global config as a safe directory
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6857006Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/keycloak/keycloak
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6929875Z Deleting the contents of '/home/runner/work/keycloak/keycloak'
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6933568Z ##[group]Determining repository object format
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6935336Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6936638Z ##[group]Initializing the repository
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.6941270Z [command]/usr/bin/git init /home/runner/work/keycloak/keycloak
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7064627Z hint: Using 'master' as the name for the initial branch. This default branch name
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7066750Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7068944Z hint: to use in all of your new repositories, which will suppress this warning,
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7070652Z hint: call:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7071693Z hint:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7072893Z hint: 	git config --global init.defaultBranch <name>
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7074309Z hint:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7075652Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7077769Z hint: 'development'. The just-created branch can be renamed via this command:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7079713Z hint:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7080768Z hint: 	git branch -m <name>
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7082066Z hint:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7083435Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7085492Z Initialized empty Git repository in /home/runner/work/keycloak/keycloak/.git/
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7090176Z [command]/usr/bin/git remote add origin https://github.com/keycloak/keycloak
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7146699Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7148928Z ##[group]Disabling automatic garbage collection
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7151278Z [command]/usr/bin/git config --local gc.auto 0
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7188664Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7190396Z ##[group]Setting up auth
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7191663Z Removing SSH command configuration
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7193387Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7231991Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7666871Z Removing HTTP extra header
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7672901Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7707465Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7976511Z Removing includeIf entries pointing to credentials config files
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.7982391Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.8015732Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.8291200Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-2b5aab1b-b56b-4722-b17f-96394e29d159.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.8332971Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/keycloak/keycloak/.git.path /home/runner/work/_temp/git-credentials-2b5aab1b-b56b-4722-b17f-96394e29d159.config
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.8365677Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/keycloak/keycloak/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-2b5aab1b-b56b-4722-b17f-96394e29d159.config
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.8400723Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-2b5aab1b-b56b-4722-b17f-96394e29d159.config
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.8436055Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-2b5aab1b-b56b-4722-b17f-96394e29d159.config
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.8471817Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.8473212Z ##[group]Fetching the repository
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:18.8479809Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +f210cd844981857d0c79ac32e58629c32ba53fe3:refs/remotes/pull/55395/merge
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:24.2083259Z From https://github.com/keycloak/keycloak
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:24.2085444Z  * [new ref]           f210cd844981857d0c79ac32e58629c32ba53fe3 -> pull/55395/merge
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:24.2088152Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:24.2089891Z ##[group]Determining the checkout info
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:24.2091170Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:24.2091997Z [command]/usr/bin/git sparse-checkout disable
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:24.2132446Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:24.2164609Z ##[group]Checking out the ref
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:24.2168084Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/55395/merge
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2357089Z Updating files:  97% (13344/13631)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2431243Z Updating files:  98% (13359/13631)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2526855Z Updating files:  99% (13495/13631)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2527548Z Updating files: 100% (13631/13631)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2528038Z Updating files: 100% (13631/13631), done.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2705785Z Note: switching to 'refs/remotes/pull/55395/merge'.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2706423Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2706777Z You are in 'detached HEAD' state. You can look around, make experimental
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2707513Z changes and commit them, and you can discard any commits you make in this
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2708240Z state without impacting any branches by switching back to a branch.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2708955Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2709242Z If you want to create a new branch to retain commits you create, you may
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2709925Z do so (now or later) by using -c with the switch command. Example:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2710295Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2710505Z   git switch -c <new-branch-name>
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2710776Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2710944Z Or undo this operation with:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2711534Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2711705Z   git switch -
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2711918Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2712320Z Turn off this advice by setting config variable advice.detachedHead to false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2712825Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2713323Z HEAD is now at f210cd84 Merge 34985468f11e40760c26d2400e7f654d3d054807 into b58f23e8d3510a792ef653d8a766bc2cd642be52
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2745352Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2799119Z [command]/usr/bin/git log -1 --format=%H
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.2826395Z f210cd844981857d0c79ac32e58629c32ba53fe3
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.3164047Z Prepare all required actions
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.3164769Z Getting action download info
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.4561699Z Download action repository 'actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c' (SHA:3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9069169Z ##[group]Run ./.github/actions/integration-test-setup
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9069543Z with:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9069752Z   jdk-version: 21
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9069971Z   jdk-dist: temurin
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9070194Z   download-dist: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9070434Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9070636Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9070974Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9071304Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9071558Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9071798Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9131197Z ##[start-action display=Update /etc/hosts;id=integration-test-setup.update-hosts]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9163354Z Prepare all required actions
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9207570Z ##[group]Run ./.github/actions/update-hosts
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9207919Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9208141Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9208728Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9209073Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9209324Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9209565Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9213336Z ##[start-action display=Update /etc/hosts;id=integration-test-setup.update-hosts.update-hosts-linux]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9265001Z ##[group]Run printf "\n\n$(cat .github/actions/update-hosts/hosts)" | sudo tee -a /etc/hosts
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9265952Z ^[[36;1mprintf "\n\n$(cat .github/actions/update-hosts/hosts)" | sudo tee -a /etc/hosts^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9304020Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9304403Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9304618Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9304981Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9305335Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9305619Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9305879Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9470838Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9471114Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9472255Z 127.0.0.1 localtest.me admin.localtest.me localhost-myapp.localtest.me localhost-sso.localtest.me realmFrontend.localtest.me proxy.kc.localtest.me
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9478531Z ::1 localtest.me admin.localtest.me localhost-myapp.localtest.me localhost-sso.localtest.me realmFrontend.localtest.me proxy.kc.localtest.me
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9479733Z 127.0.0.1 redirect-loopback-v4.kc.test
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9484595Z ::1 redirect-loopback-v6.kc.test
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9500511Z ##[end-action id=integration-test-setup.update-hosts.update-hosts-linux;outcome=success;conclusion=success;duration_ms=28]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9506479Z ##[start-action display=Update C:\Windows\System32\drivers\etc\hosts;id=integration-test-setup.update-hosts.update-hosts-windows]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9513232Z ##[end-action id=integration-test-setup.update-hosts.update-hosts-windows;outcome=skipped;conclusion=skipped;duration_ms=0]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9525026Z ##[end-action id=integration-test-setup.update-hosts;outcome=success;conclusion=success;duration_ms=39]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9527360Z ##[start-action display=Setup Java;id=integration-test-setup.setup-java]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9566400Z Prepare all required actions
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:25.9566898Z Getting action download info
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.0956682Z Download action repository 'actions/setup-java@de7274f081f381c8f8158605e0321c36c376e2e6' (SHA:de7274f081f381c8f8158605e0321c36c376e2e6)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5237605Z ##[group]Run ./.github/actions/java-setup
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5237906Z with:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5238196Z   distribution: temurin
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5238679Z   java-version: 21
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5238897Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5239327Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5239661Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5239994Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5240249Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5240487Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5244706Z ##[start-action display=Setup Java;id=integration-test-setup.setup-java.setup-java]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5443691Z ##[group]Run actions/setup-java@de7274f081f381c8f8158605e0321c36c376e2e6
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5444079Z with:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5444281Z   distribution: temurin
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5444510Z   java-version: 21
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5444734Z   java-package: jdk
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5444947Z   check-latest: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5445168Z   force-download: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5445383Z   set-default: true
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5445586Z   server-id: github
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5445827Z   mvn-repositories-include-central: true
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5446156Z   mvn-repositories-prioritize-central: true
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5446483Z   overwrite-settings: true
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5446728Z   cache-read-only: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5446957Z   job-status: success
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5449865Z   token: ***
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5450099Z   show-download-progress: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5450365Z   problem-matcher: true
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5450583Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5450782Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5451130Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5451471Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5451732Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.5452183Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6213364Z ##[group]Installed distributions
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6448209Z Resolved Java 21.0.13+9 from tool-cache
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6449067Z Setting Java 21.0.13+9 as the default
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6456973Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6457206Z Java configuration:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6457672Z   Distribution: temurin
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6458148Z   Version: 21.0.13+9
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6458924Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6459469Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6460296Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6493435Z Creating settings.xml with server-id: github
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6496542Z Creating toolchains.xml for JDK version 21 from temurin
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6500657Z Writing to /home/runner/.m2/settings.xml
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6512644Z Writing to /home/runner/.m2/toolchains.xml
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6521426Z Configured MAVEN_ARGS to include -ntp to suppress Maven transfer progress logs. Set 'show-download-progress: true' to keep the download progress output.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6607025Z ##[end-action id=integration-test-setup.setup-java.setup-java;outcome=success;conclusion=success;duration_ms=136]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6610575Z ##[start-action display=Configure Maven for CI;id=integration-test-setup.setup-java.__run]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6639924Z ##[group]Run # -B: batch mode, -nsu: don't check for snapshot updates
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6640477Z ^[[36;1m# -B: batch mode, -nsu: don't check for snapshot updates^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6640842Z ^[[36;1margs="-B -nsu"^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6641335Z ^[[36;1m# HTTP transport settings for Maven Resolver 1.9.x (Maven 3.9.x); Maven 4 uses aether.transport.http.* instead.^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6642359Z ^[[36;1m# Drop pooled connections after 25 seconds (default: 300), as GitHub runners kept reusing connections that were already closed (https://github.com/keycloak/keycloak/pull/22946).^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6643230Z ^[[36;1margs="$args -Daether.connector.http.connectionMaxTtl=25"^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6643928Z ^[[36;1m# Retry failed downloads up to 5 times (default: 3), as Maven Central occasionally fails a single artifact with a transient error.^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6644603Z ^[[36;1margs="$args -Daether.connector.http.retryHandler.count=5"^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6645377Z ^[[36;1m# By default only 429 and 503 are retried with a back-off; add 502 (Bad Gateway) and 504 (Gateway Timeout).^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6646204Z ^[[36;1m# See https://github.com/apache/maven-resolver/issues/2151 for a request to make this configurable and to cover more status codes.^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6646999Z ^[[36;1margs="$args -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504"^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6647523Z ^[[36;1mecho "MAVEN_ARGS=$args" >> "$GITHUB_ENV"^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6685005Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6685362Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6685570Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6685892Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6686269Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6686574Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6686938Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6687454Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6687888Z   MAVEN_ARGS: -ntp
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6688104Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6757435Z ##[end-action id=integration-test-setup.setup-java.__run;outcome=success;conclusion=success;duration_ms=14]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6763170Z ##[end-action id=integration-test-setup.setup-java;outcome=success;conclusion=success;duration_ms=723]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6765569Z ##[start-action display=Maven cache;id=integration-test-setup.maven-cache]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6834074Z Prepare all required actions
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.6834548Z Getting action download info
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.8012517Z Download action repository 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9' (SHA:55cc8345863c7cc4c66a329aec7e433d2d1c52a9)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9646612Z ##[group]Run ./.github/actions/maven-cache
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9646907Z with:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9647136Z   create-cache-if-it-doesnt-exist: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9647456Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9647661Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9647993Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9648578Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9648928Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9649287Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9649785Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9650716Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9651524Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9657290Z ##[start-action display=Key for weekly rotation of cache;id=integration-test-setup.maven-cache.weekly-cache-key]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9684148Z ##[group]Run echo "key=mvn-`date -u "+%Y-%U"`" >> $GITHUB_OUTPUT
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9684576Z ^[[36;1mecho "key=mvn-`date -u "+%Y-%U"`" >> $GITHUB_OUTPUT^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9718794Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9719160Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9719367Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9719691Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9720028Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9720290Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9720651Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9721146Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9722083Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9722910Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9820537Z ##[end-action id=integration-test-setup.maven-cache.weekly-cache-key;outcome=success;conclusion=success;duration_ms=16]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9823222Z ##[start-action display=Maven cache;id=integration-test-setup.maven-cache.cache-maven-repository]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9829834Z ##[end-action id=integration-test-setup.maven-cache.cache-maven-repository;outcome=skipped;conclusion=skipped;duration_ms=0]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9832128Z ##[start-action display=Maven cache;id=integration-test-setup.maven-cache.restore-maven-repository]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9939781Z ##[group]Run actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9940193Z with:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9940535Z   path: ~/.m2/repository/*/*
+Adapter IT	UNKNOWN STEP	~/.m2/wrapper/dists
+Adapter IT	UNKNOWN STEP	!~/.m2/repository/org/keycloak
+Adapter IT	UNKNOWN STEP	
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9940984Z   key: mvn-and-wrapper-Linux-mvn-2026-47
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9941319Z   restore-keys: mvn-and-wrapper-Linux-mvn-
+Adapter IT	UNKNOWN STEP	
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9941629Z   enableCrossOsArchive: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9941899Z   fail-on-cache-miss: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9942138Z   lookup-only: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9942354Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9942552Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9942874Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9943214Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9943476Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9943832Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9944337Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9945271Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:26.9946064Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:27.4584152Z Cache hit for: mvn-and-wrapper-Linux-mvn-2026-47
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:28.8565411Z Received 12582912 of 1325451209 (0.9%), 11.7 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:29.8626176Z Received 138412032 of 1325451209 (10.4%), 65.1 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:30.8616662Z Received 322961408 of 1325451209 (24.4%), 101.6 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:31.8618131Z Received 499122176 of 1325451209 (37.7%), 118.1 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:32.8617554Z Received 666894336 of 1325451209 (50.3%), 126.4 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:33.8653718Z Received 809500672 of 1325451209 (61.1%), 127.9 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:34.8644324Z Received 989855744 of 1325451209 (74.7%), 134.2 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:35.8763010Z Received 1132462080 of 1325451209 (85.4%), 134.3 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:36.8709608Z Received 1296039936 of 1325451209 (97.8%), 136.7 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:37.0829501Z Received 1325451209 of 1325451209 (100.0%), 136.6 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:37.0832300Z Cache Size: ~1264 MB (1325451209 B)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:37.1004341Z [command]/usr/bin/tar -xf /home/runner/work/_temp/89ff408c-9697-4e90-839c-0c6c7c0813d5/cache.tzst -P -C /home/runner/work/keycloak/keycloak --use-compress-program unzstd
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.0448089Z Cache restored successfully
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.6094057Z Cache restored from key: mvn-and-wrapper-Linux-mvn-2026-47
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.6285852Z ##[end-action id=integration-test-setup.maven-cache.restore-maven-repository;outcome=success;conclusion=success;duration_ms=14645]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.6290403Z ##[start-action display=Restore Quarkus snapshot cache;id=integration-test-setup.maven-cache.restore-quarkus-snapshot]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.6298742Z ##[end-action id=integration-test-setup.maven-cache.restore-quarkus-snapshot;outcome=skipped;conclusion=skipped;duration_ms=0]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.6301100Z ##[start-action display=Node cache;id=integration-test-setup.maven-cache.node-cache]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.6331533Z Prepare all required actions
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.6331966Z Getting action download info
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7674410Z ##[group]Run ./.github/actions/node-cache
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7674701Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7674899Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7675217Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7675559Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7675821Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7676371Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7676895Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7677819Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7678902Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7683741Z ##[start-action display=Get Node.js and PNPM versions;id=integration-test-setup.maven-cache.node-cache.tooling-versions]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7706790Z ##[group]Run echo "node=$(cat js/pom.xml | grep '<node.version>' | cut -d '>' -f 2 | cut -d '<' -f 1 | cut -c 2-)" >> $GITHUB_OUTPUT
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7707573Z ^[[36;1mecho "node=$(cat js/pom.xml | grep '<node.version>' | cut -d '>' -f 2 | cut -d '<' -f 1 | cut -c 2-)" >> $GITHUB_OUTPUT^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7708299Z ^[[36;1mecho "pnpm=$(cat js/pom.xml | grep '<pnpm.version>' | cut -d '>' -f 2 | cut -d '<' -f 1 | cut -c 1-)" >> $GITHUB_OUTPUT^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7741082Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7741428Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7741633Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7741952Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7742287Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7742544Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7742902Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7743399Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7744503Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7745316Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7926981Z ##[end-action id=integration-test-setup.maven-cache.node-cache.tooling-versions;outcome=success;conclusion=success;duration_ms=24]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7930534Z ##[start-action display=Cache Node.js and PNPM binaries;id=integration-test-setup.maven-cache.node-cache.cache-binaries]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7977296Z ##[group]Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7977656Z with:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7978028Z   path: ~/.m2/repository/com/github/eirslett/node
+Adapter IT	UNKNOWN STEP	~/.m2/repository/com/github/eirslett/pnpm
+Adapter IT	UNKNOWN STEP	
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7978919Z   key: Linux-frontend-plugin-artifacts-24.22.2-11.1.1
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7979268Z   enableCrossOsArchive: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7979532Z   fail-on-cache-miss: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7979787Z   lookup-only: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7980010Z   save-always: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7980215Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7980417Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7980732Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7981064Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7981320Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7981690Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7982183Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7983111Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:41.7983908Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:42.1706451Z Cache hit for: Linux-frontend-plugin-artifacts-24.22.2-11.1.1
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:43.4795387Z Received 8388608 of 273058334 (3.1%), 8.0 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:44.4796424Z Received 134217728 of 273058334 (49.2%), 64.0 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:45.4799040Z Received 268435456 of 273058334 (98.3%), 85.3 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:45.5314226Z Received 273058334 of 273058334 (100.0%), 85.3 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:45.5316419Z Cache Size: ~260 MB (273058334 B)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:45.5433130Z [command]/usr/bin/tar -xf /home/runner/work/_temp/83d9c31c-b030-4fed-9416-0fc073ff0ee5/cache.tzst -P -C /home/runner/work/keycloak/keycloak --use-compress-program unzstd
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.3043174Z Cache restored successfully
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.3264978Z Cache restored from key: Linux-frontend-plugin-artifacts-24.22.2-11.1.1
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.3405918Z ##[end-action id=integration-test-setup.maven-cache.node-cache.cache-binaries;outcome=success;conclusion=success;duration_ms=4547]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.3409403Z ##[start-action display=Download Node.js and PNPM;id=integration-test-setup.maven-cache.node-cache.__run]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.3414842Z ##[end-action id=integration-test-setup.maven-cache.node-cache.__run;outcome=skipped;conclusion=skipped;duration_ms=0]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.3420254Z ##[end-action id=integration-test-setup.maven-cache.node-cache;outcome=success;conclusion=success;duration_ms=4711]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.3438009Z ##[end-action id=integration-test-setup.maven-cache;outcome=success;conclusion=success;duration_ms=19667]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.3441316Z ##[start-action display=PNPM store cache;id=integration-test-setup.pnpm-store-cache]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.3475301Z Prepare all required actions
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.3475802Z Getting action download info
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.4823114Z Download action repository 'google/wireit@9d7c2e5346f8ef1b1ab6014c4e96c74e234f7ed5' (SHA:9d7c2e5346f8ef1b1ab6014c4e96c74e234f7ed5)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6744835Z ##[group]Run ./.github/actions/pnpm-store-cache
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6745152Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6745367Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6745700Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6746204Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6746468Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6746835Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6747360Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6748297Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6749400Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6754948Z ##[start-action display=Key for weekly rotation of cache;id=integration-test-setup.pnpm-store-cache.weekly-cache-key]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6772863Z ##[group]Run echo "key=pnpm-store-`date -u "+%Y-%U"`" >> $GITHUB_OUTPUT
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6773350Z ^[[36;1mecho "key=pnpm-store-`date -u "+%Y-%U"`" >> $GITHUB_OUTPUT^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6804563Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6804916Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6805129Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6805465Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6805808Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6806085Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6806468Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6806978Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6807918Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6808839Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6899125Z ##[end-action id=integration-test-setup.pnpm-store-cache.weekly-cache-key;outcome=success;conclusion=success;duration_ms=14]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6902033Z ##[start-action display=Cache PNPM store;id=integration-test-setup.pnpm-store-cache.__actions_cache]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6941461Z ##[group]Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6941826Z with:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6942176Z   path: ~/.local/share/pnpm/store
+Adapter IT	UNKNOWN STEP	~/AppData/Local/pnpm/store
+Adapter IT	UNKNOWN STEP	~/Library/pnpm/store
+Adapter IT	UNKNOWN STEP	
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6942613Z   key: Linux-pnpm-store-2026-47
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6942889Z   enableCrossOsArchive: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6943319Z   fail-on-cache-miss: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6943579Z   lookup-only: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6943798Z   save-always: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6944010Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6944218Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6944540Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6944880Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6945137Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6945497Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6946000Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6946947Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:46.6947754Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:47.0691567Z Cache hit for: Linux-pnpm-store-2026-47
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:48.3796341Z Received 12582912 of 111430348 (11.3%), 12.0 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:48.9969810Z Received 111430348 of 111430348 (100.0%), 65.7 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:48.9972627Z Cache Size: ~106 MB (111430348 B)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:49.0079667Z [command]/usr/bin/tar -xf /home/runner/work/_temp/1ef2a595-c716-4be8-a28a-5c6a9d47bb04/cache.tzst -P -C /home/runner/work/keycloak/keycloak --use-compress-program unzstd
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3595065Z Cache restored successfully
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3722379Z Cache restored from key: Linux-pnpm-store-2026-47
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3810446Z ##[end-action id=integration-test-setup.pnpm-store-cache.__actions_cache;outcome=success;conclusion=success;duration_ms=4690]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3813965Z ##[start-action display=Get Kiota version;id=integration-test-setup.pnpm-store-cache.kiota-version]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3834972Z ##[group]Run echo "version=$(grep -o '"KIOTA_VERSION": "[^"]*"' js/libs/keycloak-admin-client/package.json | cut -d '"' -f 4)" >> $GITHUB_OUTPUT
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3835941Z ^[[36;1mecho "version=$(grep -o '"KIOTA_VERSION": "[^"]*"' js/libs/keycloak-admin-client/package.json | cut -d '"' -f 4)" >> $GITHUB_OUTPUT^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3868022Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3868672Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3868905Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3869249Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3869599Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3869877Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3870248Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3870770Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3871725Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3872573Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3965916Z ##[end-action id=integration-test-setup.pnpm-store-cache.kiota-version;outcome=success;conclusion=success;duration_ms=15]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.3968303Z ##[start-action display=Cache Kiota binary;id=integration-test-setup.pnpm-store-cache.__actions_cache_2]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4006999Z ##[group]Run actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4007371Z with:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4007626Z   path: js/libs/keycloak-admin-client/.kiota
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4007949Z   key: Linux-kiota-v1.32.4
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4008224Z   enableCrossOsArchive: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4008798Z   fail-on-cache-miss: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4009140Z   lookup-only: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4009376Z   save-always: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4009593Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4009809Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4010144Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4010497Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4010986Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4011375Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4011889Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4012847Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.4013652Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:51.7598869Z Cache hit for: Linux-kiota-v1.32.4
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.0682518Z Received 0 of 74687551 (0.0%), 0.0 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.6887858Z Received 74687551 of 74687551 (100.0%), 43.9 MBs/sec
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.6889868Z Cache Size: ~71 MB (74687551 B)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.6930278Z [command]/usr/bin/tar -xf /home/runner/work/_temp/66dfeee6-6286-426a-8a15-e39ffcc35be0/cache.tzst -P -C /home/runner/work/keycloak/keycloak --use-compress-program unzstd
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9051793Z Cache restored successfully
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9163894Z Cache restored from key: Linux-kiota-v1.32.4
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9311312Z ##[end-action id=integration-test-setup.pnpm-store-cache.__actions_cache_2;outcome=success;conclusion=success;duration_ms=2534]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9314111Z ##[start-action display=Set up Wireit GitHub Actions caching;id=integration-test-setup.pnpm-store-cache.__google_wireit]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9356511Z ##[group]Run google/wireit@9d7c2e5346f8ef1b1ab6014c4e96c74e234f7ed5
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9356887Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9357109Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9357455Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9357987Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9358275Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9359080Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9359921Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9361127Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9361958Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9665277Z [main] Launching background custodian service
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:53.9673029Z [main] Writing logs to /tmp/wireit_custodian_logs_gr6rlQ
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.6917413Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.6918050Z [custodian] Trying port 53643
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.6919068Z [custodian] Listening on port 53643
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.6919520Z 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.6919836Z [main] Custodian server ready
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.6961388Z ##[end-action id=integration-test-setup.pnpm-store-cache.__google_wireit;outcome=success;conclusion=success;duration_ms=2764]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.6966408Z ##[end-action id=integration-test-setup.pnpm-store-cache;outcome=success;conclusion=success;duration_ms=10352]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.6969402Z ##[start-action display=Download Keycloak Maven artifacts;id=integration-test-setup.download-keycloak]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7011206Z ##[group]Run actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7011630Z with:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7011848Z   name: m2-keycloak.tzts
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7012112Z   merge-multiple: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7012364Z   repository: keycloak/keycloak
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7012633Z   run-id: 45599776078
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7012876Z   skip-decompress: false
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7013144Z   digest-mismatch: error
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7013377Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7013596Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7013939Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7014306Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7014589Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7014970Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7015490Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7016623Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7017450Z   WIREIT_CACHE: github
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7017711Z   WIREIT_CACHE_GITHUB_CUSTODIAN_PORT: 53643
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.7018007Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:56.8466818Z Downloading single artifact
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:57.1126934Z Preparing to download the following artifacts:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:57.1127913Z - m2-keycloak.tzts (ID: 15013309875, Size: 427067010, Expected Digest: sha256:ac5d102cc18b63cba227202bcb3144f184c860c8d7d862161a580ac6d97f8d6c)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:57.6388630Z Redirecting to blob download url: https://productionresultssa2.blob.core.windows.net/actions-results/2618a8a3-f23b-8e21-82a6-254b622fcd7b/workflow-job-run-8fdf9fcd-9d25-5b35-83a7-a24c98e78fd6/artifacts/edc4cfb0355d37e325eaae6eb235756b36f79720f66ece617babf28220e9d051.zip
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:57.6391857Z Starting download of artifact to: /home/runner/work/keycloak/keycloak
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:57.9417453Z (node:2563) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:01:57.9419620Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8538057Z SHA256 digest of downloaded artifact is ac5d102cc18b63cba227202bcb3144f184c860c8d7d862161a580ac6d97f8d6c
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8539502Z Artifact download completed successfully.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8540558Z Total of 1 artifact(s) downloaded
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8546928Z Download artifact has finished successfully
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8719805Z ##[end-action id=integration-test-setup.download-keycloak;outcome=success;conclusion=success;duration_ms=17174]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8722595Z ##[start-action display=Extract Keycloak Maven artifacts;id=integration-test-setup.extract-maven-artifacts]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8746136Z ##[group]Run if [ "$RUNNER_OS" == "Windows" ]; then
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8746650Z ^[[36;1mif [ "$RUNNER_OS" == "Windows" ]; then^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8747119Z ^[[36;1m  # zstd binary might be missing in older versions, install only when necessary^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8747638Z ^[[36;1m  which zstd > /dev/null || choco install zstandard^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8747991Z ^[[36;1mfi^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8748528Z ^[[36;1mtar -C ~/ --use-compress-program="zstd -d" -xf m2-keycloak.tzts^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8785476Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8785868Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8786103Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8786618Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8786989Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8787328Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8787737Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8788277Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8789632Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8790478Z   WIREIT_CACHE: github
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8790757Z   WIREIT_CACHE_GITHUB_CUSTODIAN_PORT: 53643
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:13.8791065Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.5113341Z ##[end-action id=integration-test-setup.extract-maven-artifacts;outcome=success;conclusion=success;duration_ms=638]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.5117792Z ##[start-action display=Download Keycloak distribution;id=integration-test-setup.download-keycloak-dist]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.5125473Z ##[end-action id=integration-test-setup.download-keycloak-dist;outcome=skipped;conclusion=skipped;duration_ms=0]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6486076Z ##[group]Run ./mvnw install -DskipTests -f distribution/pom.xml
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6486894Z ^[[36;1m./mvnw install -DskipTests -f distribution/pom.xml^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6525443Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6525832Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6526064Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6526434Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6526824Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6527111Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6527519Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6528100Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6529339Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6530230Z   WIREIT_CACHE: github
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6530508Z   WIREIT_CACHE_GITHUB_CUSTODIAN_PORT: 53643
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:14.6530818Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.3201159Z [INFO] Loading cache configuration from /home/runner/work/keycloak/keycloak/.mvn/maven-build-cache-config.xml
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.3386129Z [INFO] Scanning for projects...
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5339924Z [INFO] ------------------------------------------------------------------------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5369201Z [INFO] Reactor Build Order:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5369732Z [INFO] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5370348Z [INFO] Distribution Parent                                                [pom]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5371287Z [INFO] Galleon Feature Pack Builds                                        [pom]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5372234Z [INFO] Keycloak Galleon Feature Pack: SAML Adapter                        [pom]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5373707Z [INFO] Keycloak SAML Wildfly Modules                                      [pom]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5374677Z [INFO] Keycloak SAML Wildfly Adapter Distro                               [pom]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5375577Z [INFO] Keycloak Wildfly SAML Adapter                                      [pom]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5376483Z [INFO] SAML Adapters Distribution Parent                                  [pom]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5377439Z [INFO] Keycloak Galleon Feature Pack: SAML Adapter Layer Metadata Tests   [jar]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5569770Z [INFO] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5570985Z [INFO] -------------< org.keycloak:keycloak-distribution-parent >--------------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5573757Z [INFO] Building Distribution Parent 999.0.0-SNAPSHOT                      [1/8]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5574657Z [INFO]   from pom.xml
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.5583211Z [INFO] --------------------------------[ pom ]---------------------------------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.6011386Z [INFO] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.6020847Z [INFO] --- install:3.1.4:install (default-install) @ keycloak-distribution-parent ---
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.7335968Z [INFO] Installing /home/runner/work/keycloak/keycloak/distribution/pom.xml to /home/runner/.m2/repository/org/keycloak/keycloak-distribution-parent/999.0.0-SNAPSHOT/keycloak-distribution-parent-999.0.0-SNAPSHOT.pom
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9791228Z [INFO] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9792226Z [INFO] -------------< org.keycloak:galleon-feature-packs-parent >--------------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9793315Z [INFO] Building Galleon Feature Pack Builds 999.0.0-SNAPSHOT              [2/8]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9794586Z [INFO]   from galleon-feature-packs/pom.xml
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9795635Z [INFO] --------------------------------[ pom ]---------------------------------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9806196Z [INFO] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9806955Z [INFO] --- install:3.1.4:install (default-install) @ galleon-feature-packs-parent ---
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9816882Z [INFO] Installing /home/runner/work/keycloak/keycloak/distribution/galleon-feature-packs/pom.xml to /home/runner/.m2/repository/org/keycloak/galleon-feature-packs-parent/999.0.0-SNAPSHOT/galleon-feature-packs-parent-999.0.0-SNAPSHOT.pom
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9847895Z [INFO] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9849099Z [INFO] ----------< org.keycloak:keycloak-saml-adapter-galleon-pack >-----------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9850583Z [INFO] Building Keycloak Galleon Feature Pack: SAML Adapter 999.0.0-SNAPSHOT [3/8]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9851918Z [INFO]   from galleon-feature-packs/saml-adapter-galleon-pack/pom.xml
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:19.9853030Z [INFO] --------------------------------[ pom ]---------------------------------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:20.2810156Z [INFO] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:20.2839851Z [INFO] --- resources:3.3.1:copy-resources (copy-resources) @ keycloak-saml-adapter-galleon-pack ---
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:20.3860259Z [INFO] Copying 14 resources from src/main/resources to target/resources
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:20.3994164Z [INFO] Copying 3 resources from src/main/layers/metadata to target/resources
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:20.4008289Z [INFO] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:20.4009702Z [INFO] --- licenses:2.3.1.Final:insert-versions (update-licenses-xml) @ keycloak-saml-adapter-galleon-pack ---
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:21.7159790Z [INFO] Sort licenses true
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:22.4636471Z [INFO] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:22.4637522Z [INFO] --- wfgp:8.1.2.Final:build-feature-pack (keycloak-saml-adapter-galleon-pack-build) @ keycloak-saml-adapter-galleon-pack ---
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:25.4922798Z Nov 25, 2026 11:02:25 AM org.wildfly.core.embedded.LoggerContext$JBossLoggingModuleLogger greeting
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:25.4923638Z INFO: JBoss Modules version 2.1.6.Final
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:26.1619708Z Nov 25, 2026 11:02:26 AM org.jboss.msc.service.ServiceContainerImpl <clinit>
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:26.1620238Z INFO: JBoss MSC version 1.5.6.Final
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:26.3407697Z Nov 25, 2026 11:02:26 AM org.jboss.as.server.ApplicationServerService start
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:26.3408261Z INFO: WFLYSRV0049: WildFly Core 31.0.3.Final starting
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:27.0339324Z Nov 25, 2026 11:02:27 AM org.jboss.as.controller.extension.ExtensionRegistry$ExtensionContextImpl registerSubsystem
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:27.0495175Z INFO: WFLYCTL0033: Extension 'xts' is deprecated and may not be supported in future versions
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:27.0599344Z Nov 25, 2026 11:02:27 AM org.jboss.as.controller.extension.ExtensionAddHandler initializeExtension
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:27.0710648Z WARN: WFLYCTL0506: Extension org.wildfly.extension.jakarta.data.JakartaDataExtension from module org.wildfly.extension.jakarta.data is not enabled by the current stability level
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:27.0860535Z Nov 25, 2026 11:02:27 AM org.jboss.as.controller.extension.ExtensionRegistry$ExtensionContextImpl registerSubsystem
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:27.0956607Z INFO: WFLYCTL0033: Extension 'security' is deprecated and may not be supported in future versions
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:27.3589733Z Nov 25, 2026 11:02:27 AM org.wildfly.security.Version <clinit>
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:27.3649257Z INFO: ELY00001: WildFly Elytron version 2.8.2.Final
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:27.4890488Z Nov 25, 2026 11:02:27 AM org.jboss.as.server.ServerService finishBoot
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:27.4891529Z INFO: WFLYSRV0212: Resuming server
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:27.4929839Z Nov 25, 2026 11:02:27 AM org.jboss.as.server.BootstrapListener printBootStatisticsMessage
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:27.4931429Z INFO: WFLYSRV0025: WildFly Core 31.0.3.Final started in 1937ms - Started 27 of 30 services (3 services are lazy, passive or on-demand) - Server configuration file in use: standalone.xml - Minimum feature stability level: community
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0069051Z Nov 25, 2026 11:02:28 AM org.jboss.as.server.ApplicationServerService stop
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0070221Z INFO: WFLYSRV0050: WildFly Core 31.0.3.Final stopped in 6ms
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0102076Z Nov 25, 2026 11:02:28 AM org.wildfly.core.embedded.Configuration$Builder setModulePath
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0103596Z WARN: WFLYEMB0145: The module loader has already been configured. Changing the module.path property will have no effect.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0105145Z Nov 25, 2026 11:02:28 AM org.wildfly.core.embedded.Configuration$Builder setSystemPackages
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0107091Z WARN: WFLYEMB0145: The module loader has already been configured. Changing the jboss.modules.system.pkgs property will have no effect.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0108932Z Nov 25, 2026 11:02:28 AM org.wildfly.core.embedded.Configuration$Builder addSystemPackages
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0110718Z WARN: WFLYEMB0145: The module loader has already been configured. Changing the jboss.modules.system.pkgs property will have no effect.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0112579Z Nov 25, 2026 11:02:28 AM org.wildfly.core.embedded.LoggerContext$JBossLoggingModuleLogger greeting
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0113780Z INFO: JBoss Modules version 2.1.6.Final
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0169953Z Nov 25, 2026 11:02:28 AM org.jboss.as.server.ApplicationServerService start
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0180655Z INFO: WFLYSRV0049: WildFly Core 31.0.3.Final starting
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0559786Z Nov 25, 2026 11:02:28 AM org.jboss.as.server.ServerService finishBoot
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0569523Z INFO: WFLYSRV0212: Resuming server
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0570580Z Nov 25, 2026 11:02:28 AM org.jboss.as.server.BootstrapListener printBootStatisticsMessage
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0572835Z INFO: WFLYSRV0025: WildFly Core 31.0.3.Final started in 44ms - Started 27 of 30 services (3 services are lazy, passive or on-demand) - Server configuration file in use: standalone-local.xml - Minimum feature stability level: community
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0707314Z Couldn't get deployment details for the subsystem keycloak-saml
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0816104Z Nov 25, 2026 11:02:28 AM org.jboss.as.server.ApplicationServerService stop
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.0849208Z INFO: WFLYSRV0050: WildFly Core 31.0.3.Final stopped in 7ms
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:28.4630808Z We have a a dependency on [org.wildfly:wildfly-ee-galleon-pack: inherit-packages=false excludedPackages=product.conf inheritConfigs=false] that allows for family members in the wildfly:jakarta-ee-10+ family
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.0975682Z [INFO] 🔎 Generating Feature Pack Documentation
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.1317701Z [INFO] 🔎 Exporting log messages from artifact lists...
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.4543668Z [INFO] ✏️ Log Message Reference page generated
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5861661Z [INFO] 📦 Archive generated at /home/runner/work/keycloak/keycloak/distribution/galleon-feature-packs/saml-adapter-galleon-pack/target/keycloak-saml-adapter-galleon-pack-999.0.0-SNAPSHOT-doc.zip
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5865419Z [INFO] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5866465Z [INFO] --- install:3.1.4:install (default-install) @ keycloak-saml-adapter-galleon-pack ---
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5897216Z [INFO] Installing /home/runner/work/keycloak/keycloak/distribution/galleon-feature-packs/saml-adapter-galleon-pack/pom.xml to /home/runner/.m2/repository/org/keycloak/keycloak-saml-adapter-galleon-pack/999.0.0-SNAPSHOT/keycloak-saml-adapter-galleon-pack-999.0.0-SNAPSHOT.pom
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5916568Z [INFO] Installing /home/runner/work/keycloak/keycloak/distribution/galleon-feature-packs/saml-adapter-galleon-pack/target/keycloak-saml-adapter-galleon-pack-999.0.0-SNAPSHOT.zip to /home/runner/.m2/repository/org/keycloak/keycloak-saml-adapter-galleon-pack/999.0.0-SNAPSHOT/keycloak-saml-adapter-galleon-pack-999.0.0-SNAPSHOT.zip
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5922165Z [INFO] Installing /home/runner/work/keycloak/keycloak/distribution/galleon-feature-packs/saml-adapter-galleon-pack/target/keycloak-saml-adapter-galleon-pack-999.0.0-SNAPSHOT-artifact-list.txt to /home/runner/.m2/repository/org/keycloak/keycloak-saml-adapter-galleon-pack/999.0.0-SNAPSHOT/keycloak-saml-adapter-galleon-pack-999.0.0-SNAPSHOT-artifact-list.txt
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5928748Z [INFO] Installing /home/runner/work/keycloak/keycloak/distribution/galleon-feature-packs/saml-adapter-galleon-pack/target/keycloak-saml-adapter-galleon-pack-999.0.0-SNAPSHOT-manifest.yaml to /home/runner/.m2/repository/org/keycloak/keycloak-saml-adapter-galleon-pack/999.0.0-SNAPSHOT/keycloak-saml-adapter-galleon-pack-999.0.0-SNAPSHOT-manifest.yaml
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5938130Z [INFO] Installing /home/runner/work/keycloak/keycloak/distribution/galleon-feature-packs/saml-adapter-galleon-pack/target/keycloak-saml-adapter-galleon-pack-999.0.0-SNAPSHOT-doc.zip to /home/runner/.m2/repository/org/keycloak/keycloak-saml-adapter-galleon-pack/999.0.0-SNAPSHOT/keycloak-saml-adapter-galleon-pack-999.0.0-SNAPSHOT-doc.zip
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5969737Z [INFO] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5970575Z [INFO] -------------< org.keycloak:keycloak-saml-wildfly-modules >-------------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5971958Z [INFO] Building Keycloak SAML Wildfly Modules 999.0.0-SNAPSHOT            [4/8]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5973363Z [INFO]   from saml-adapters/wildfly-adapter/wildfly-modules/pom.xml
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:30.5974510Z [INFO] --------------------------------[ pom ]---------------------------------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:31.9009420Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/3.8.0/maven-assembly-plugin-3.8.0.pom
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3396213Z [INFO] ------------------------------------------------------------------------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3397507Z [INFO] Reactor Summary for Distribution Parent 999.0.0-SNAPSHOT:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3406600Z [INFO] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3407544Z [INFO] Distribution Parent ................................ SUCCESS [  0.423 s]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3409146Z [INFO] Galleon Feature Pack Builds ........................ SUCCESS [  0.006 s]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3410335Z [INFO] Keycloak Galleon Feature Pack: SAML Adapter ........ SUCCESS [ 10.611 s]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3411491Z [INFO] Keycloak SAML Wildfly Modules ...................... FAILURE [  2.744 s]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3439316Z [INFO] Keycloak SAML Wildfly Adapter Distro ............... SKIPPED
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3449099Z [INFO] Keycloak Wildfly SAML Adapter ...................... SKIPPED
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3450253Z [INFO] SAML Adapters Distribution Parent .................. SKIPPED
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3451408Z [INFO] Keycloak Galleon Feature Pack: SAML Adapter Layer Metadata Tests SKIPPED
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3453698Z [INFO] ------------------------------------------------------------------------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3454869Z [INFO] BUILD FAILURE
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3468015Z [INFO] ------------------------------------------------------------------------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3469841Z [INFO] Total time:  14.092 s
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3470591Z [INFO] Finished at: 2026-11-25T11:02:33Z
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3471479Z [INFO] ------------------------------------------------------------------------
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3473146Z [ERROR] Plugin org.apache.maven.plugins:maven-assembly-plugin:3.8.0 or one of its dependencies could not be resolved:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3476307Z [ERROR] 	The following artifacts could not be resolved: org.apache.maven.plugins:maven-assembly-plugin:pom:3.8.0 (absent): Could not transfer artifact org.apache.maven.plugins:maven-assembly-plugin:pom:3.8.0 from/to central (https://repo.maven.apache.org/maven2): status code: 403, reason phrase: Forbidden (403)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3479099Z [ERROR] -> [Help 1]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3479773Z [ERROR] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3480688Z [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3482003Z [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3482909Z [ERROR] 
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3483951Z [ERROR] For more information about the errors and possible solutions, please read the following articles:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.3485458Z [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/PluginResolutionException
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.4006808Z ##[error]Process completed with exit code 1.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.4091741Z Prepare all required actions
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.4092380Z Getting action download info
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.5581351Z Download action repository 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a' (SHA:043fb46d1a93c77aae656e7c1c64a875d1fc6a0a)
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7879486Z ##[group]Run ./.github/actions/upload-flaky-tests
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7879839Z with:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7880062Z   job-name: Adapter IT
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7880304Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7880526Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7880872Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7881236Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7881515Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7881906Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7882447Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7883467Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7884317Z   WIREIT_CACHE: github
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7884604Z   WIREIT_CACHE_GITHUB_CUSTODIAN_PORT: 53643
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7887655Z   GH_TOKEN: ***
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7887904Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7892095Z ##[start-action display=Find flaky tests;id=__self.flaky-tests]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7921365Z ##[group]Run FLAKES=""
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7921653Z ^[[36;1mFLAKES=""^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7921896Z ^[[36;1mSEP=""^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7922247Z ^[[36;1mfor dir in $(find -type d -name 'surefire-reports*'); do^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7922776Z ^[[36;1m  for i in $(grep -l -E '<flakyFailure|<flakyError' $dir/TEST-*.xml); do^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7923214Z ^[[36;1m    FLAKES="$FLAKES$SEP$i"^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7923512Z ^[[36;1m    SEP=$'\n'^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7923758Z ^[[36;1m  done^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7923991Z ^[[36;1mdone^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7924203Z ^[[36;1m^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7924427Z ^[[36;1mif [ "$FLAKES" != "" ]; then^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7924719Z ^[[36;1m  PR="55395"^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7925015Z ^[[36;1m  JOB_NAME="Adapter IT"^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7925293Z ^[[36;1m^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7925502Z ^[[36;1m  MATRIX=""^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7925761Z ^[[36;1m  if [ "$MATRIX" != "" ]; then^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7926261Z ^[[36;1m    JOB_NAME="$JOB_NAME ($MATRIX)"^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7926577Z ^[[36;1m  fi^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7926793Z ^[[36;1m^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7927397Z ^[[36;1m  JOB_URL=$(gh api repos/keycloak/keycloak/actions/runs/45599776078/jobs --paginate --jq ".jobs | map(select(.name == \"$JOB_NAME\")) | .[].html_url")^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7928075Z ^[[36;1m^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7928570Z ^[[36;1m  echo "job_name=$JOB_NAME" >> job-summary.properties^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7929031Z ^[[36;1m  echo "job_url=$JOB_URL" >> job-summary.properties^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7929408Z ^[[36;1m  if [ "$PR" != "" ]; then^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7929746Z ^[[36;1m    echo "pr=$PR" >> job-summary.properties^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7930275Z ^[[36;1m    echo "pr_url=https://github.com/keycloak/keycloak/pull/$PR" >> job-summary.properties^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7930761Z ^[[36;1m  fi^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7930980Z ^[[36;1m^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7931225Z ^[[36;1m  echo "flakes<<EOF" >> $GITHUB_OUTPUT^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7931618Z ^[[36;1m  echo "job-summary.properties" >> $GITHUB_OUTPUT^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7931996Z ^[[36;1m  echo "$FLAKES" >> $GITHUB_OUTPUT^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7932319Z ^[[36;1m  echo "EOF" >> $GITHUB_OUTPUT^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7932611Z ^[[36;1mfi^[[0m
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7963852Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7964230Z env:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7964465Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7964834Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7965207Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7965703Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7966109Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7966648Z   JAVA_HOME_21_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-9/x64
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7967616Z   MAVEN_ARGS: -B -nsu -Daether.connector.http.connectionMaxTtl=25 -Daether.connector.http.retryHandler.count=5 -Daether.connector.http.retryHandler.serviceUnavailable=429,502,503,504
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7968700Z   WIREIT_CACHE: github
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7968983Z   WIREIT_CACHE_GITHUB_CUSTODIAN_PORT: 53643
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7971710Z   GH_TOKEN: ***
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.7971954Z ##[endgroup]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.9046057Z ##[end-action id=__self.flaky-tests;outcome=success;conclusion=success;duration_ms=115]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.9049083Z ##[start-action display=Run actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a;id=__self.__actions_upload-artifact]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.9053735Z ##[end-action id=__self.__actions_upload-artifact;outcome=skipped;conclusion=skipped;duration_ms=0]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.9145673Z Post job cleanup.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.9152807Z ##[start-action display=Cache Kiota binary;id=__e890a977-63a9-43f0-af11-b9ccae651af2.__actions_cache_2]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.9155028Z ##[end-action id=__e890a977-63a9-43f0-af11-b9ccae651af2.__actions_cache_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.9157043Z ##[start-action display=Cache PNPM store;id=__e890a977-63a9-43f0-af11-b9ccae651af2.__actions_cache]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.9159310Z ##[end-action id=__e890a977-63a9-43f0-af11-b9ccae651af2.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.9161465Z ##[start-action display=Cache Node.js and PNPM binaries;id=__e890a977-63a9-43f0-af11-b9ccae651af2.cache-binaries]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.9163500Z ##[end-action id=__e890a977-63a9-43f0-af11-b9ccae651af2.cache-binaries;outcome=skipped;conclusion=skipped;duration_ms=0]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.9165462Z ##[start-action display=Setup Java;id=__e890a977-63a9-43f0-af11-b9ccae651af2.setup-java]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:33.9255568Z Post job cleanup.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.0040395Z ##[end-action id=__e890a977-63a9-43f0-af11-b9ccae651af2.setup-java;outcome=success;conclusion=success;duration_ms=87]
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.0110683Z Post job cleanup.
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1054052Z [command]/usr/bin/git version
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1104148Z git version 2.56.1
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1157988Z Temporarily overriding HOME='/home/runner/work/_temp/2368d139-ade9-4f31-8fda-3e75902dd5e9' before making global git config changes
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1159655Z Adding repository directory to the temporary git global config as a safe directory
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1166161Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/keycloak/keycloak
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1207463Z Removing SSH command configuration
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1216346Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1264320Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1593935Z Removing HTTP extra header
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1601025Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1647230Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1959281Z Removing includeIf entries pointing to credentials config files
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1966879Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.1999741Z includeif.gitdir:/home/runner/work/keycloak/keycloak/.git.path
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2000747Z includeif.gitdir:/home/runner/work/keycloak/keycloak/.git/worktrees/*.path
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2001425Z includeif.gitdir:/github/workspace/.git.path
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2001979Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2010547Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/keycloak/keycloak/.git.path
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2037472Z /home/runner/work/_temp/git-credentials-2b5aab1b-b56b-4722-b17f-96394e29d159.config
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2051417Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/keycloak/keycloak/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-2b5aab1b\-b56b\-4722\-b17f\-96394e29d159\.config
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2095801Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/keycloak/keycloak/.git/worktrees/*.path
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2123644Z /home/runner/work/_temp/git-credentials-2b5aab1b-b56b-4722-b17f-96394e29d159.config
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2136549Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/keycloak/keycloak/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-2b5aab1b\-b56b\-4722\-b17f\-96394e29d159\.config
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2174913Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2201887Z /github/runner_temp/git-credentials-2b5aab1b-b56b-4722-b17f-96394e29d159.config
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2212349Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-2b5aab1b\-b56b\-4722\-b17f\-96394e29d159\.config
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2251186Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2277744Z /github/runner_temp/git-credentials-2b5aab1b-b56b-4722-b17f-96394e29d159.config
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2287623Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-2b5aab1b\-b56b\-4722\-b17f\-96394e29d159\.config
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2327965Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2628084Z Removing credentials config '/home/runner/work/_temp/git-credentials-2b5aab1b-b56b-4722-b17f-96394e29d159.config'
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.2783204Z Cleaning up orphan processes
+Adapter IT	UNKNOWN STEP	2026-11-25T11:02:34.3152088Z Terminate orphan process: pid (2551) (MainThread)
+Status Check - Keycloak CI	UNKNOWN STEP	﻿2026-11-25T11:42:26.4470650Z Current runner version: '2.338.2'
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4495896Z ##[group]Runner Image Provisioner
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4496733Z Hosted Compute Agent
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4497618Z Version: 20261111.635
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4498338Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4499845Z Build Date: 2026-11-11T01:49:01Z
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4500733Z Worker ID: {29ac9479-e20a-4a87-9fcb-7f0ae51135e7}
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4501595Z Region: westus3
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4502229Z Cloud: Azure
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4502839Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4504633Z ##[group]Operating System
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4505413Z Ubuntu
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4505987Z 26.04.1
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4506636Z LTS
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4507229Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4508056Z ##[group]Runner Image
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4508769Z Image: ubuntu-26.04
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4509412Z Version: 20261116.202.1
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4510935Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261116.202/images/ubuntu/Ubuntu2604-Readme.md
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4512715Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261116.202
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4513791Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4514739Z ##[group]GITHUB_TOKEN Permissions
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4516349Z Contents: read
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4516868Z Metadata: read
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4517314Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4519390Z Secret source: None
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4520090Z Cache mode: write
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4520739Z Prepare workflow directory
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4849623Z Prepare all required actions
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.4903184Z Getting action download info
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.7705053Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:26.9410072Z Complete job name: Status Check - Keycloak CI
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0100492Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0101304Z with:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0101777Z   sparse-checkout: .github
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0102236Z   repository: keycloak/keycloak
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0105284Z   token: ***
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0105641Z   ssh-strict: true
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0106000Z   ssh-user: git
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0106368Z   persist-credentials: true
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0106762Z   clean: true
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0107485Z   sparse-checkout-cone-mode: true
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0107922Z   fetch-depth: 1
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0108274Z   fetch-tags: false
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0108634Z   show-progress: true
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0108991Z   lfs: false
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0109323Z   submodules: false
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0109687Z   set-safe-directory: true
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0110092Z   allow-unsafe-pr-checkout: false
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0110728Z env:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0111084Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0111638Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0112248Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0112675Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.0113072Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2256109Z Syncing repository: keycloak/keycloak
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2257775Z ##[group]Getting Git version info
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2258385Z Working directory is '/home/runner/work/keycloak/keycloak'
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2259206Z [command]/usr/bin/git version
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2268000Z git version 2.56.1
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2283137Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2291204Z Temporarily overriding HOME='/home/runner/work/_temp/bc9f136d-e648-47cc-8b1a-93e4da6eb71f' before making global git config changes
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2292313Z Adding repository directory to the temporary git global config as a safe directory
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2295247Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/keycloak/keycloak
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2347533Z Deleting the contents of '/home/runner/work/keycloak/keycloak'
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2354666Z ##[group]Determining repository object format
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2356048Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2356899Z ##[group]Initializing the repository
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2357880Z [command]/usr/bin/git init /home/runner/work/keycloak/keycloak
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2435874Z hint: Using 'master' as the name for the initial branch. This default branch name
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2436920Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2438281Z hint: to use in all of your new repositories, which will suppress this warning,
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2439075Z hint: call:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2439449Z hint:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2439908Z hint: 	git config --global init.defaultBranch <name>
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2440455Z hint:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2440966Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2441775Z hint: 'development'. The just-created branch can be renamed via this command:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2442401Z hint:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2442782Z hint: 	git branch -m <name>
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2443275Z hint:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2444092Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2445426Z Initialized empty Git repository in /home/runner/work/keycloak/keycloak/.git/
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2453787Z [command]/usr/bin/git remote add origin https://github.com/keycloak/keycloak
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2499282Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2500185Z ##[group]Disabling automatic garbage collection
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2501695Z [command]/usr/bin/git config --local gc.auto 0
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2530970Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2532036Z ##[group]Setting up auth
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2532485Z Removing SSH command configuration
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2535481Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2563332Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2902644Z Removing HTTP extra header
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2907625Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.2937146Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.3169557Z Removing includeIf entries pointing to credentials config files
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.3170820Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.3199235Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.3431920Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-c17d76df-2f97-4686-9b0f-6839bcabb368.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.3465218Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/keycloak/keycloak/.git.path /home/runner/work/_temp/git-credentials-c17d76df-2f97-4686-9b0f-6839bcabb368.config
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.3493127Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/keycloak/keycloak/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-c17d76df-2f97-4686-9b0f-6839bcabb368.config
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.3523251Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-c17d76df-2f97-4686-9b0f-6839bcabb368.config
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.3551220Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-c17d76df-2f97-4686-9b0f-6839bcabb368.config
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.3576531Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.3577616Z ##[group]Fetching the repository
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:27.3583035Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +f210cd844981857d0c79ac32e58629c32ba53fe3:refs/remotes/pull/55395/merge
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.1689825Z From https://github.com/keycloak/keycloak
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.1691464Z  * [new ref]         f210cd844981857d0c79ac32e58629c32ba53fe3 -> pull/55395/merge
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.1694985Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.1696340Z ##[group]Determining the checkout info
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.1698076Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.1699308Z ##[group]Setting up sparse checkout
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.1700202Z [command]/usr/bin/git sparse-checkout set .github
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.1746614Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.1749922Z ##[group]Checking out the ref
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.1751013Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/55395/merge
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7383380Z Note: switching to 'refs/remotes/pull/55395/merge'.
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7384774Z 
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7385172Z You are in 'detached HEAD' state. You can look around, make experimental
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7385879Z changes and commit them, and you can discard any commits you make in this
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7386479Z state without impacting any branches by switching back to a branch.
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7386857Z 
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7387112Z If you want to create a new branch to retain commits you create, you may
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7387879Z do so (now or later) by using -c with the switch command. Example:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7388211Z 
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7388388Z   git switch -c <new-branch-name>
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7388637Z 
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7388821Z Or undo this operation with:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7389057Z 
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7389190Z   git switch -
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7389373Z 
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7389730Z Turn off this advice by setting config variable advice.detachedHead to false
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7390140Z 
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7390855Z HEAD is now at f210cd8 Merge 34985468f11e40760c26d2400e7f654d3d054807 into b58f23e8d3510a792ef653d8a766bc2cd642be52
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7397826Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7443637Z [command]/usr/bin/git log -1 --format=%H
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7468816Z f210cd844981857d0c79ac32e58629c32ba53fe3
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7721262Z Prepare all required actions
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7784059Z ##[group]Run ./.github/actions/status-check
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7784357Z with:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7790481Z   jobs: {
+Status Check - Keycloak CI	UNKNOWN STEP	  "conditional": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {
+Status Check - Keycloak CI	UNKNOWN STEP	      "ci": "true",
+Status Check - Keycloak CI	UNKNOWN STEP	      "ci-sssd": "false",
+Status Check - Keycloak CI	UNKNOWN STEP	      "ci-aurora": "false",
+Status Check - Keycloak CI	UNKNOWN STEP	      "ci-azure": "false",
+Status Check - Keycloak CI	UNKNOWN STEP	      "ci-additional-dbs": "false",
+Status Check - Keycloak CI	UNKNOWN STEP	      "ci-quarkus": "false",
+Status Check - Keycloak CI	UNKNOWN STEP	      "ci-store": "false",
+Status Check - Keycloak CI	UNKNOWN STEP	      "ci-webauthn": "true",
+Status Check - Keycloak CI	UNKNOWN STEP	      "ci-admin-v2": "false",
+Status Check - Keycloak CI	UNKNOWN STEP	      "ci-jackson3": "true"
+Status Check - Keycloak CI	UNKNOWN STEP	    }
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "build": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "unit-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "sast-check": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "base-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "adapter-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "failure",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "quarkus-unit-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "skipped",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "quarkus-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "jdk-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "store-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "store-integration-tests-additional": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "skipped",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "volatile-sessions-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "skipped",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "http-client-v2-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "skipped",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "store-model-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "skipped",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "clustering-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "fips-unit-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "fips-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "forms-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "webauthn-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "sssd-unit-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "skipped",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "migration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "migration-tests-cs": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "external-infinispan-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "skipped",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "test-framework": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "base-new-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "mixed-cluster-compatibility-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "skipped",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "scim-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "ssf-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "authzen-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "admin-v2-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "skipped",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "jackson3-admin-client-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "testsuite-deprecation-check": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "stateless-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "skipped",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  },
+Status Check - Keycloak CI	UNKNOWN STEP	  "stateless-cluster-integration-tests": {
+Status Check - Keycloak CI	UNKNOWN STEP	    "result": "success",
+Status Check - Keycloak CI	UNKNOWN STEP	    "outputs": {}
+Status Check - Keycloak CI	UNKNOWN STEP	  }
+Status Check - Keycloak CI	UNKNOWN STEP	}
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7796584Z env:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7796797Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7797109Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7797573Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7797818Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7798053Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7844140Z ##[start-action display=Check jobs;id=__self.check-jobs]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7976945Z ##[group]Run JOBS='{
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7978446Z ^[[36;1mJOBS='{^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7978697Z ^[[36;1m  "conditional": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7978952Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7979206Z ^[[36;1m    "outputs": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7979438Z ^[[36;1m      "ci": "true",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7979670Z ^[[36;1m      "ci-sssd": "false",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7979948Z ^[[36;1m      "ci-aurora": "false",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7980201Z ^[[36;1m      "ci-azure": "false",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7980734Z ^[[36;1m      "ci-additional-dbs": "false",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7981008Z ^[[36;1m      "ci-quarkus": "false",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7981255Z ^[[36;1m      "ci-store": "false",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7981508Z ^[[36;1m      "ci-webauthn": "true",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7981749Z ^[[36;1m      "ci-admin-v2": "false",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7981989Z ^[[36;1m      "ci-jackson3": "true"^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7982217Z ^[[36;1m    }^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7982407Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7982608Z ^[[36;1m  "build": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7982827Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7983063Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7983280Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7983481Z ^[[36;1m  "unit-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7983719Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7983975Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7984188Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7984384Z ^[[36;1m  "sast-check": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7984613Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7984843Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7985053Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7985263Z ^[[36;1m  "base-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7985514Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7985747Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7985960Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7986177Z ^[[36;1m  "adapter-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7986436Z ^[[36;1m    "result": "failure",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7986665Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7986875Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7987081Z ^[[36;1m  "quarkus-unit-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7987321Z ^[[36;1m    "result": "skipped",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7987778Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7988049Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7988403Z ^[[36;1m  "quarkus-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7988657Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7988896Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7989106Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7989313Z ^[[36;1m  "jdk-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7989550Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7989775Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7989981Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7990189Z ^[[36;1m  "store-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7990446Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7990668Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7990877Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7991117Z ^[[36;1m  "store-integration-tests-additional": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7991396Z ^[[36;1m    "result": "skipped",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7991623Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7991828Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7992033Z ^[[36;1m  "volatile-sessions-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7992294Z ^[[36;1m    "result": "skipped",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7992523Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7992747Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7992950Z ^[[36;1m  "http-client-v2-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7993195Z ^[[36;1m    "result": "skipped",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7993422Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7993629Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7993830Z ^[[36;1m  "store-model-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7994061Z ^[[36;1m    "result": "skipped",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7994281Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7994485Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7994697Z ^[[36;1m  "clustering-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7994966Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7995196Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7995406Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7995604Z ^[[36;1m  "fips-unit-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7995839Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7996066Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7996271Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7996476Z ^[[36;1m  "fips-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7996898Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7997143Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7997533Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7997846Z ^[[36;1m  "forms-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7998104Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7998337Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7998548Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7998768Z ^[[36;1m  "webauthn-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7999027Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7999255Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7999462Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7999664Z ^[[36;1m  "sssd-unit-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.7999905Z ^[[36;1m    "result": "skipped",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8000138Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8000360Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8000557Z ^[[36;1m  "migration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8000792Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8001026Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8001239Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8001435Z ^[[36;1m  "migration-tests-cs": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8001678Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8001907Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8002121Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8002339Z ^[[36;1m  "external-infinispan-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8002595Z ^[[36;1m    "result": "skipped",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8002824Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8003030Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8003230Z ^[[36;1m  "test-framework": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8003464Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8003692Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8003898Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8004109Z ^[[36;1m  "base-new-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8004503Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8004738Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8004970Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8005206Z ^[[36;1m  "mixed-cluster-compatibility-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8005482Z ^[[36;1m    "result": "skipped",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8005714Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8005926Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8006131Z ^[[36;1m  "scim-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8006377Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8006612Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8006821Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8007026Z ^[[36;1m  "ssf-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8007281Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8007730Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8007939Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8008163Z ^[[36;1m  "authzen-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8008437Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8008671Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8008878Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8009081Z ^[[36;1m  "admin-v2-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8009309Z ^[[36;1m    "result": "skipped",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8009540Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8009763Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8009976Z ^[[36;1m  "jackson3-admin-client-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8010235Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8010461Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8010674Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8010890Z ^[[36;1m  "testsuite-deprecation-check": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8011146Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8011369Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8011569Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8011767Z ^[[36;1m  "stateless-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8012003Z ^[[36;1m    "result": "skipped",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8012227Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8012437Z ^[[36;1m  },^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8012660Z ^[[36;1m  "stateless-cluster-integration-tests": {^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8013054Z ^[[36;1m    "result": "success",^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8013294Z ^[[36;1m    "outputs": {}^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8013504Z ^[[36;1m  }^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8013696Z ^[[36;1m}'^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8013901Z ^[[36;1m^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8014104Z ^[[36;1mecho "Job status:"^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8014459Z ^[[36;1mecho $JOBS | jq -r 'to_entries[] | " - \(.key): \(.value.result)"'^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8014765Z ^[[36;1m^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8015023Z ^[[36;1mfor i in $(echo $JOBS | jq -r 'to_entries[] | .value.result'); do^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8015376Z ^[[36;1m  if [ "$i" != "success" ] && [ "$i" != "skipped" ]; then^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8015654Z ^[[36;1m    echo ""^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8015877Z ^[[36;1m    echo "Status check not okay!"^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8016127Z ^[[36;1m    exit 1^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8016323Z ^[[36;1m  fi^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8016522Z ^[[36;1mdone^[[0m
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8050806Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8051141Z env:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8051389Z   SUREFIRE_RERUN_FAILING_COUNT: 2
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8051679Z   SUREFIRE_RETRY: -Dsurefire.rerunFailingTestsCount=2
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8051981Z   KC_TEST_GITHUB_SLOW_METHOD: 10
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8052222Z   KC_TEST_GITHUB_SLOW_CLASS: 60
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8052450Z ##[endgroup]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8120611Z Job status:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8145497Z  - conditional: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8145872Z  - build: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8146194Z  - unit-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8146490Z  - sast-check: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8146771Z  - base-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8147057Z  - adapter-integration-tests: failure
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8147475Z  - quarkus-unit-tests: skipped
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8147779Z  - quarkus-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8148047Z  - jdk-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8148530Z  - store-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8148816Z  - store-integration-tests-additional: skipped
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8149113Z  - volatile-sessions-tests: skipped
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8149371Z  - http-client-v2-tests: skipped
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8149624Z  - store-model-tests: skipped
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8149879Z  - clustering-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8150147Z  - fips-unit-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8150397Z  - fips-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8150652Z  - forms-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8150920Z  - webauthn-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8151187Z  - sssd-unit-tests: skipped
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8151426Z  - migration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8151662Z  - migration-tests-cs: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8152009Z  - external-infinispan-tests: skipped
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8152398Z  - test-framework: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8152770Z  - base-new-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8153209Z  - mixed-cluster-compatibility-tests: skipped
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8153651Z  - scim-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8154039Z  - ssf-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8154371Z  - authzen-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8154699Z  - admin-v2-tests: skipped
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8155017Z  - jackson3-admin-client-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8155417Z  - testsuite-deprecation-check: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8155830Z  - stateless-tests: skipped
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8156227Z  - stateless-cluster-integration-tests: success
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8178723Z 
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8178954Z Status check not okay!
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8190769Z ##[error]Process completed with exit code 1.
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8205153Z ##[end-action id=__self.check-jobs;outcome=failure;conclusion=failure;duration_ms=36]
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.8325819Z Post job cleanup.
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9009794Z [command]/usr/bin/git version
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9074516Z git version 2.56.1
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9101157Z Temporarily overriding HOME='/home/runner/work/_temp/06056af3-117c-469f-a593-8fe536c9204d' before making global git config changes
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9101966Z Adding repository directory to the temporary git global config as a safe directory
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9104498Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/keycloak/keycloak
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9133854Z Removing SSH command configuration
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9138867Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9170464Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9439780Z Removing HTTP extra header
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9445458Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9479917Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9746540Z Removing includeIf entries pointing to credentials config files
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9751980Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9775586Z includeif.gitdir:/home/runner/work/keycloak/keycloak/.git.path
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9776222Z includeif.gitdir:/home/runner/work/keycloak/keycloak/.git/worktrees/*.path
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9776653Z includeif.gitdir:/github/workspace/.git.path
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9777011Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9782536Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/keycloak/keycloak/.git.path
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9802239Z /home/runner/work/_temp/git-credentials-c17d76df-2f97-4686-9b0f-6839bcabb368.config
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9810815Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/keycloak/keycloak/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-c17d76df\-2f97\-4686\-9b0f\-6839bcabb368\.config
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9848598Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/keycloak/keycloak/.git/worktrees/*.path
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9868968Z /home/runner/work/_temp/git-credentials-c17d76df-2f97-4686-9b0f-6839bcabb368.config
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9882346Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/keycloak/keycloak/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-c17d76df\-2f97\-4686\-9b0f\-6839bcabb368\.config
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9904996Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9926564Z /github/runner_temp/git-credentials-c17d76df-2f97-4686-9b0f-6839bcabb368.config
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9933954Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-c17d76df\-2f97\-4686\-9b0f\-6839bcabb368\.config
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9962850Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9982750Z /github/runner_temp/git-credentials-c17d76df-2f97-4686-9b0f-6839bcabb368.config
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:28.9988929Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-c17d76df\-2f97\-4686\-9b0f\-6839bcabb368\.config
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:29.0022290Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:29.0270835Z Removing credentials config '/home/runner/work/_temp/git-credentials-c17d76df-2f97-4686-9b0f-6839bcabb368.config'
+Status Check - Keycloak CI	UNKNOWN STEP	2026-11-25T11:42:29.0399963Z Cleaning up orphan processes
